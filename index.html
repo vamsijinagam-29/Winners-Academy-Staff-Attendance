@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Winners Academy Rajam | Staff Attendance</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><img src="logo.png" alt="Winners Academy Rajam"><time id="clock"></time><button id="navBtn">Sign in</button></nav>
+<main id="home">
+<section class="hero"><div><h1>Mark your day at Winners Academy.</h1><p>Record entry and exit from the academy, and apply for leave in the same place.</p>
+<p><a class="btn" href="#login">Sign in</a> <a class="btn ghost" href="#help">How it works</a></p></div><img src="logo.png" alt=""></section>
+<section id="help" class="reveal"><h2>Questions staff ask</h2>
+<details><summary>Where can I mark attendance?</summary><p>Within 100 metres of the academy, with location turned on.</p></details>
+<details><summary>What if I forget to mark exit?</summary><p>Keep the page open and it marks exit when you leave the area. Otherwise it shows Missed exit for Admin to correct.</p></details>
+<details><summary>What if I am absent without applying?</summary><p>The day is recorded as leave without permission.</p></details>
+<p>Spoorthi Degree College, beside Bhashyam School, Telaga Street, Rajam. Call 87908 41804.</p></section>
+<section id="login" class="reveal"><h2>Sign in</h2><form id="loginForm"><label>Username<input id="u" required autocomplete="username"></label><label>Password<input id="p" type="password" required></label><button class="btn">Sign in</button></form></section>
+</main>
+<main id="app" hidden></main><p id="msg" role="status"></p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script><script src="script.js"></script></body></html>
